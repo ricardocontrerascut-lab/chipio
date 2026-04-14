@@ -1,0 +1,15 @@
+def interpretar(texto):
+
+    if "mostrar" in texto:
+        mensaje = texto.replace("mostrar", "").strip()
+        return {"tipo": "mostrar", "mensaje": mensaje}
+
+    if "guardar" in texto:
+        partes = texto.replace("guardar", "").split("=")
+        return {
+            "tipo": "guardar",
+            "nombre": partes[0].strip(),
+            "valor": partes[1].strip()
+        }
+
+    return {"tipo": "desconocido"}

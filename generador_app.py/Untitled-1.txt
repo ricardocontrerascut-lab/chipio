@@ -1,0 +1,30 @@
+def generar_app(tipo):
+
+    tipo = tipo.lower()
+
+    if "gastos" in tipo:
+        return {
+            "titulo": "Control de Gastos",
+            "campos": ["descripcion", "monto"],
+            "acciones": ["guardar", "mostrar"]
+        }
+
+    if "ventas" in tipo:
+        return {
+            "titulo": "Sistema de Ventas",
+            "campos": ["producto", "precio"],
+            "acciones": ["guardar", "mostrar"]
+        }
+
+    if "clientes" in tipo:
+        return {
+            "titulo": "Registro de Clientes",
+            "campos": ["nombre", "edad"],
+            "acciones": ["guardar", "mostrar"]
+        }
+
+    return {
+        "titulo": "App Básica",
+        "campos": ["dato"],
+        "acciones": ["mostrar"]
+    }
